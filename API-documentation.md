@@ -6,5 +6,5 @@ __GET__ list of sorted restaurants | /search | username, latitude, longitude, ti
 __GET__ return a user object with his history and preference| /user/:name | | history will contain actual restaurant object instead of restaurant id
 __PUT__ return the updated restaurant| /restaurant/:id | img_url(array of image urls) | duplicated urls won't be inserted. 
 __POST__ status 200 OK | /select | username, restaurantId, like, date, rating, location |  like should be 1 or 0, rating is a number, location should be an object contains latitude, longitude and distance , date should be a Date object
-
+__DELTE__ updated user | /user/:username/restaurant/:restaurantId | | delete restaurant from history, using _id from the databse
 
