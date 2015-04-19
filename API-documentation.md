@@ -1,5 +1,7 @@
-# API
+#URL
+dry-fortress-8563.herokuapp.com/
 
+# API
 method and return value | route | url parameters or payload | notes
 ---- | ---- | ---- | ---- | ----
 __GET__ list of sorted restaurants | /search | username, latitude, longitude, time, radius | time is optional if not given,time would be server local time, please use something like `encodeURI(new Date())` as the string parameter . Radius is also optional, if not given, will call foursquare API without radius paramter and will use radius = 500 when compute the distance score
