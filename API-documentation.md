@@ -9,7 +9,7 @@ __GET__ return a user object with his history and preference| /user/:name | | hi
 __PUT__ return the updated restaurant| /restaurant/:id | img_url(array of image urls) | duplicated urls won't be inserted. 
 __POST__ status 200 OK | /select | username, restaurantId, like, date, rating, location |  like should be 1 or 0, rating is a number, location should be an object contains latitude, longitude and distance , date should be like "2015-04-18T21:16:18+0800" which contains UTC offset
 __DELTE__ updated user | /user /:username /history /:id | | delete history from user
-__PUT__ update history in user | /user/:name/history/:id| |{
+__PUT__ update history in user | /user/:name/history/:id|{
 "username": "lop",
 "restaurantId": "5536f86dde76e248106c773f",
 "like": "1",
