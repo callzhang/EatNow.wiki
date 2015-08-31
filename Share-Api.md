@@ -7,9 +7,12 @@ Share a text, image and a deep link that when a user click our sharing, it can s
 ## Wechat issues
 1. When we use custom url scheme to share the restaurant, it can not link back to our app since Wechat disables custom url scheme for security reason. 
 2. We cannot link user to AppStore when a user does not install our app.
+
 ## Facebook messenger issue
+
 1. Facebook messenger does not allow pre-fill text( Facebook policy(https://developers.facebook.com/policy/#control), we cannot share the text by default.
 2. Facebook messenger does not allow to share image and url together, it parse url content to generate the share message instead. Therefore, we cannot share useful information to messenger.
+
 ## What we want the we api done
 1. We need a website to display restaurants' information. When we sharing, we share an URL to represent a restaurant. e.g. (http://eatnow.cc/restaurant/xxxx) .
 2. The web page should be compatible with Facebook messenger that it can generate the share information.
