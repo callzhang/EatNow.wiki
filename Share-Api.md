@@ -16,4 +16,5 @@ Share a text, image and a deep link that when a user click our sharing, it can s
 ## What we want the we api done
 1. We need a website to display restaurants' information. When we sharing, we share an URL to represent a restaurant. e.g. (http://eatnow.cc/restaurant/xxxx) .
 2. The web page should be compatible with Facebook messenger that it can generate the share information.
-3. When a user visit the URL, it 
+3. The web page should return App Links[http://applinks.org/] information, when user open it in safari, it can return to our app.
+4. We need an server api to get restaurant json by restaurant id.
